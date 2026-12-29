@@ -1,9 +1,9 @@
 class Unspin < Formula
   desc "Start an Alpine Linux guest from a Ruby Unfile"
   homepage "https://github.com/udzura/unspin"
-  url "https://github.com/udzura/unspin/releases/download/v0.3.2/unspin-v0.3.2-macos-arm64.tar.gz"
-  version "0.3.2"
-  sha256 "58acfaf719262e3bee0316d7719c4891581b87df7ed6a785c1ba38baf2f58caf"
+  url "https://github.com/udzura/unspin/releases/download/v0.3.3/unspin-v0.3.3-macos-arm64.tar.gz"
+  version "0.3.3"
+  sha256 "3f992524479d290a7a63c845bc4ffd2558c08e74410990f8231fa82c5744b97f"
   license "Apache-2.0"
 
   depends_on arch: :arm64
